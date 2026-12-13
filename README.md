@@ -1,7 +1,9 @@
 # ts-module1-python
 
 **Name:** Esther Ikponmwosa Osayabomwen
+
 **Course:** Data Science, TS Academy
+
 **Module:** 1, Python for Data Science
 
 This repository contains my Module 1 Python assignments: seven small exercises and one larger program, the gradebook.
